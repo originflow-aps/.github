@@ -1,15 +1,18 @@
 # OriginFlow APS · 制原科技
 
-**Can we accept a rush order without delaying another shipment?**
+We build advanced planning and scheduling software in Shanghai for manufacturers operating in China. Our team has worked in lean manufacturing consulting since 2017.
 
-We work with production planners in discrete manufacturing. Our scheduling software checks machine capacity, shared tooling, changeovers and material availability against promised dates.
+## Two scheduling decisions
 
-- [Try an urgent order in the interactive schedule](https://www.originflow.cn/en/)
-- [See how a rubber plant scheduled machines and molds together](https://www.originflow.cn/en/rubber-scheduling/)
-- [Prepare a scheduling trial with one production line](https://www.originflow.cn/en/scheduling-trial/)
+**OriginFlow ETO APS** · A drawing is five days late. Which project loses its test slot? Trace shared engineering resources, drawing approvals and critical parts across projects. Compare forecast dates with the work that can actually start today.
 
-## Try the calculators
+**OriginFlow Shop Floor APS** · A rush job arrives. Which orders move? Check finite machine capacity, shared molds, changeovers and shifts in injection molding and CNC machining.
 
+[Explore the scheduling demo](https://www.originflow.cn/en/?utm_source=github&utm_campaign=org_profile) · [Review a scheduling trial](https://www.originflow.cn/en/scheduling-trial/?utm_source=github&utm_campaign=org_profile)
+
+## Planning tools
+
+- [SDBR buffer priorities](https://www.originflow.cn/en/tools/sdbr/?utm_source=github&utm_campaign=org_profile) — compare open orders by time buffer consumed.
 - [Material readiness](https://www.originflow.cn/en/tools/material-readiness/?utm_source=github&utm_campaign=org_profile) — check missing quantities by order.
 - [ABC–XYZ inventory analysis](https://www.originflow.cn/en/tools/abc-xyz/?utm_source=github&utm_campaign=org_profile) — compare consumption value with demand variability.
 
